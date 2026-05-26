@@ -54,7 +54,7 @@
 • API Key 仅保存在浏览器本地（chrome.storage.local），从不上传
 • 音频通过 WebSocket 直接传给阿里云 DashScope，不经过任何中间服务器
 • 字幕文本不存盘，关闭页面即清空
-• 完整隐私政策见：<在此填写你托管的隐私政策 URL>
+• 完整隐私政策见：https://github.com/Lynne443/japanese-live-translate/blob/main/extension-v2/PRIVACY_POLICY.md
 
 【为什么需要这些权限】
 • 标签页音频捕获 (tabCapture)：捕获正在播放的音频用于翻译
