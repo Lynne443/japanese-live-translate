@@ -6,6 +6,25 @@ Chrome 浏览器扩展，捕获标签页中的日语音频，实时翻译成中�
 
 ## 快速开始
 
+### 方式一：从 Release 下载压缩包（推荐普通用户）
+
+1. 打开 [Releases 页面](https://github.com/Lynne443/japanese-live-translate/releases/latest)，下载最新的 `japanese-live-translate-vX.Y.Z.zip`
+2. 解压后得到 `extension-v2/` 文件夹
+
+### 方式二：克隆本仓库（推荐开发者）
+
+```bash
+git clone https://github.com/Lynne443/japanese-live-translate.git
+```
+
+---
+
+得到 `extension-v2/` 文件夹后：
+
+1. 打开 `chrome://extensions/`，开启"开发者模式"
+2. 点"加载已解压的扩展程序"，选择 `extension-v2/`
+3. 在阿里云百炼申请 DashScope API Key，粘贴到扩展弹窗即可
+
 完整安装与使用说明在 [extension-v2/README.md](extension-v2/README.md)。
 
 ## 仓库结构
