@@ -1,0 +1,12 @@
+api.txt
+*.zip
+.research/
+extension/
+.claude/
+memory/
+*.bak.js
+*.bak
+node_modules/
+.DS_Store
+Thumbs.db
+extension-v2/_metadata/
