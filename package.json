@@ -1,0 +1,10 @@
+{
+  "name": "japanese-live-translate",
+  "version": "1.0.0",
+  "description": "Chrome MV3 extension for real-time Japanese-to-Chinese subtitle translation via Alibaba Cloud DashScope",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

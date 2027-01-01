@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>日语音频实时翻译</title>
+<style>
+  body { width: 292px; padding: 18px; margin: 0; background: #191b21; color: #f6f7fa; font: 13px/1.5 system-ui, sans-serif; }
+  h1 { margin: 0 0 16px; font-size: 16px; }
+  label, #status { color: #bfc6d6; }
+  input, button { border: 1px solid #474c5a; border-radius: 7px; background: #282c35; padding: 9px; color: inherit; font: inherit; }
+  input { width: 100%; box-sizing: border-box; margin: 6px 0 14px; }
+  .actions { display: flex; gap: 8px; }
+  button { flex: 1; cursor: pointer; }
+  #start { background: #2563cc; border-color: #407ae4; flex: 2; }
+  button:hover { filter: brightness(1.15); }
+  button:disabled { opacity: .6; cursor: wait; }
+  #status { margin-top: 10px; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #status.error { color: #ffa19c; }
+</style>
+<h1>日语音频实时翻译</h1>
+<label for="dashscopeKey">阿里云 DashScope API Key</label>
+<input id="dashscopeKey" type="password" autocomplete="off" placeholder="sk-…" disabled>
+<div class="actions">
+  <button id="start" disabled>开始翻译</button>
+  <button id="stop">停止</button>
+</div>
+<div id="status" role="status">未启动</div>
+<script type="module" src="popup.js"></script>
+</html>
